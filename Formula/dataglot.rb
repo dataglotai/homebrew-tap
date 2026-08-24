@@ -1,15 +1,12 @@
-# Homebrew formula template for Dataglot (OSS-107).
+# Homebrew formula template for Dataglot.
 #
 # Rendered by the release workflow with the tag's version + artifact
 # sha256s and attached to the GitHub Release as `dataglot.rb`. To
-# publish: copy the rendered file here (`Formula/dataglot.rb`) and
-# commit — see docs/install.md in the main repo.
+# publish: copy the rendered file into `dataglotai/homebrew-tap` at
+# `Formula/dataglot.rb` (manual today; becomes a push step when the
+# tap repo exists — see docs/install.md).
 #
-# NOTE: download URLs point at dataglotai/dataglot releases; the
-# formula works once the v0.5.0 artifacts are published there (same
-# tarballs as peakacom/dataglot-harness v0.5.0, sha256s unchanged).
-#
-# Install:
+# Install (after the tap exists and the repo is public):
 #   brew install dataglotai/tap/dataglot
 class Dataglot < Formula
   desc "Rust-native federated SQL engine with plan-time governance"
@@ -20,22 +17,22 @@ class Dataglot < Formula
   on_macos do
     on_arm do
       url "https://github.com/dataglotai/dataglot/releases/download/v0.5.0/dataglot-0.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "960f9d3187ca0fecf92959b730a67363c8d33c1c3e79ee1c583e83f0b7e89654"
+      sha256 "2ab23d7180657c9fc46468edf0a993688b38e964c2dd3d4b010316a53e6ef2fe"
     end
     on_intel do
       url "https://github.com/dataglotai/dataglot/releases/download/v0.5.0/dataglot-0.5.0-x86_64-apple-darwin.tar.gz"
-      sha256 "8713ca1c9596ff0c1f2d85a38fb0f7b618b5439c325f16d206dd13652c9c105c"
+      sha256 "d01da43739a2d69d81c76235688b9d8878b4b9069e155c98a5ba43d9b13f8869"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/dataglotai/dataglot/releases/download/v0.5.0/dataglot-0.5.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c638dcb4b639bbae44aeffa797126bf659c63f259418f91439f217e175bad530"
+      sha256 "b6a49ec9f81218dd2e5c919523a759a179cdeef9a298cd7a5d8881f1f0cb1405"
     end
     on_intel do
       url "https://github.com/dataglotai/dataglot/releases/download/v0.5.0/dataglot-0.5.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9facdbbe2477958651f4a51394647a498eb85b968276090f6a6b0ac171217005"
+      sha256 "12832b806bc4cf587d0fbe8740bc206978833b13240a4fee2bc6a09502a484ec"
     end
   end
 
